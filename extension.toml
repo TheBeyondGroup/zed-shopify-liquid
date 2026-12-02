@@ -12,4 +12,5 @@ commit = "e45dbac8c5fa95b1f0e00e7e0c04bc8855823391"
 
 [language_servers.liquid]
 name = "Liquid LSP"
-languages = ["Liquid"]
+languages = ["Liquid", "JS+Liquid", "CSS+Liquid"]
+language_ids = { "Liquid" = "liquid", "JS+Liquid" = "liquid", "CSS+Liquid" = "liquid" }
