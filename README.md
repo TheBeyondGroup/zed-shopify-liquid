@@ -5,14 +5,14 @@ This extension adds syntax highlighting for Liquid to Zed.
 More work is needed to bring this extension in line with vscode plugin, so
 contributions are welcome!
 
+The template content of a Liquid file is highlighted as HTML, except for
+`*.js.liquid` and `*.css.liquid` files, which are highlighted as JavaScript
+and CSS. They are registered as the `JS+Liquid` and `CSS+Liquid` languages,
+so use those names when configuring them under `"languages"` in your settings.
+
 > [!CAUTION]
-> The injections.scm used by this plugin considers the template
-> content to only be HTML.
->
-> *.js.liquid will not have correctly highlighted JS. No info is derived
-> from the file extension to set the base file type.
->
-> How to deal with this will come in the future.
+> Other base file types (for example `*.scss.liquid`) are still highlighted
+> as HTML.
 
 ## Configure Prettier formatting and Tailwind LSP
 ``` json

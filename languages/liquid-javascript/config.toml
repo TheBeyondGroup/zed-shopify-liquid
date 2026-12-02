@@ -1,0 +1,11 @@
+name = "JS+Liquid"
+grammar = "liquid"
+path_suffixes = ["js.liquid"]
+brackets = [
+    { start = "{{", end = "}}", close = true, newline = false },
+    { start = "{{-", end = "-}}", close = true, newline = false },
+    { start = "{%", end = "%}", close = true, newline = false },
+    { start = "{%-", end = "-%}", close = true, newline = false },
+]
+block_comment = ["{% comment %}", "{% endcomment %}"]
+documentation = { start = "{% doc %}", end = "{% enddoc %}", prefix = " ", tab_size = 1 }
